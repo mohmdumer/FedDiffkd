@@ -1,0 +1,31 @@
+{
+  "method": "feddiffkd_nofid",
+  "dataset": "cifar10",
+  "partition": "iid",
+  "seed": 42,
+  "rounds": 1000,
+  "last_round": 999,
+  "early_stopped": false,
+  "early_stop": {
+    "patience": 0,
+    "monitor": "train_loss",
+    "min_delta": 0.001,
+    "min_rounds": 200
+  },
+  "best_acc": 0.7631,
+  "best_round": 580,
+  "final_acc": 0.7447727272727271,
+  "final_acc_std_last10": 0.0024791494142511377,
+  "final_f1": 0.7473970477067339,
+  "final_loss": 1.2248946680242365,
+  "final_balanced_acc": 0.7447727272727271,
+  "final_client_acc_mean": 0.7408,
+  "final_client_acc_std": 0.0035369444100805418,
+  "final_client_acc_min": 0.730542,
+  "final_client_acc_p10": 0.7365438,
+  "comm_total_gb": 833.2403004169464,
+  "wall_time_h": 5.1084060845110155,
+  "peak_gpu_mem_mb": 1423.79931640625,
+  "gen_time_h": 0.0014701682329177857,
+  "syn_pool_build_h": 0.8163188864125146
+}

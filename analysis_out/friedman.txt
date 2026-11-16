@@ -1,0 +1,12 @@
+6 settings x 6 methods (metric: final_acc)
+Friedman chi2 = 22.286, p = 4.62e-04
+Nemenyi critical difference (alpha=0.05) = 3.078
+
+Average ranks (1 = best):
+method
+SCAFFOLD     1.333333
+FedDiffKD    2.333333
+FedNova      3.500000
+FedAvg       3.500000
+FedProx      4.333333
+FedDF        6.000000

@@ -1,0 +1,3 @@
+Variant,Seeds,Best acc. (%),Final acc. (%),Macro-F1 (%),Worst-10% client (%),Rounds to 80%,Synthetic data (h),Wall time (h),p vs. main
+CIFAR-10 DDPM,3,84.54 ± 0.35,83.73 ± 0.52,83.69 ± 0.50,79.28 ± 1.46,147 ± 28,0.87 ± 0.05,6.67 ± 2.18,ref.
+STL-10 DDPM (no CIFAR-10 data),3,80.60 ± 0.44,77.78 ± 0.72,77.70 ± 0.66,70.71 ± 2.05,537 ± 105,1.68 ± 0.44,5.51 ± 0.89,0.000

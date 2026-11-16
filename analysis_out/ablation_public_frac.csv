@@ -1,0 +1,3 @@
+Variant,Seeds,Best acc. (%),Final acc. (%),Macro-F1 (%),Worst-10% client (%),Rounds to 80%,Synthetic data (h),Wall time (h),p vs. main
+Full training set (main),3,84.79 ± 0.26,84.03 ± 0.13,84.00 ± 0.11,79.42 ± 0.48,155 ± 15,1.99 ± 0.44,9.52 ± 3.25,ref.
+10% public slice,3,79.88 ± 0.05,78.68 ± 0.38,78.55 ± 0.40,72.67 ± 1.91,–,2.10 ± 0.00,1.93 ± 0.01,0.002

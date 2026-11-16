@@ -1,0 +1,16 @@
+dataset,method,wall_time_h,comm_total_gb,peak_gpu_mem_mb,gen_time_h,syn_pool_build_h
+cifar10,fedavg,14.79,833.24,929.74,0.0,0.0
+cifar10,feddf,5.29,833.24,1435.13,0.0,0.0
+cifar10,feddiffkd,5.42,833.24,1432.41,0.0,0.87
+cifar10,feddiffkd_final,8.32,833.24,1427.72,0.0,1.99
+cifar10,feddiffkd_nofid,5.72,833.24,1431.69,0.0,0.87
+cifar10,feddiffkd_scaffold,9.74,1666.48,1519.31,0.0,0.82
+cifar10,fednova,3.71,833.24,788.71,0.0,0.0
+cifar10,fedprox,13.74,833.24,799.94,0.0,0.0
+cifar10,scaffold,6.76,1666.48,880.7,0.0,0.0
+fmnist,fedavg,15.76,833.15,579.1,0.0,0.0
+fmnist,feddf,21.4,833.15,1306.64,0.0,0.0
+fmnist,feddiffkd_final,13.22,833.15,1304.74,0.0,3.5
+fmnist,fednova,16.05,833.15,579.19,0.0,0.0
+fmnist,fedprox,30.11,833.15,586.05,0.0,0.0
+fmnist,scaffold,19.39,1666.31,665.85,0.0,0.0
