@@ -1,0 +1,127 @@
+== main
+fedavg          dir0.3  n=3 final 75.90±0.84 peak 76.51±0.74 p10 68.75±1.43 r80 -(0) GB/round 0.8332 traffic80 nan r70 123±21 median10 75.89±0.76
+fedavg          dir0.6  n=3 final 76.00±0.20 peak 76.75±0.24 p10 69.91±1.02 r80 -(0) GB/round 0.8332 traffic80 nan r70 80±10 median10 76.04±0.13
+fedavg          dir1.0  n=3 final 76.77±0.41 peak 77.67±0.45 p10 72.05±0.70 r80 -(0) GB/round 0.8332 traffic80 nan r70 65±5 median10 76.80±0.34
+fedavg          iid     n=3 final 74.80±0.56 peak 77.34±0.29 p10 74.10±0.64 r80 -(0) GB/round 0.8332 traffic80 nan r70 52±3 median10 74.77±0.58
+fedprox         dir0.3  n=3 final 75.16±0.72 peak 75.96±0.79 p10 67.58±1.67 r80 -(0) GB/round 0.8332 traffic80 nan r70 137±40 median10 75.20±0.73
+fedprox         dir0.6  n=3 final 76.48±0.40 peak 77.05±0.20 p10 70.08±1.18 r80 -(0) GB/round 0.8332 traffic80 nan r70 87±3 median10 76.46±0.39
+fedprox         dir1.0  n=3 final 76.26±0.11 peak 77.10±0.11 p10 71.25±0.48 r80 -(0) GB/round 0.8332 traffic80 nan r70 63±3 median10 76.27±0.13
+fedprox         iid     n=3 final 73.89±1.30 peak 77.10±0.49 p10 73.11±1.10 r80 -(0) GB/round 0.8332 traffic80 nan r70 55±0 median10 73.89±1.32
+scaffold        dir0.3  n=5 final 82.89±0.17 peak 83.50±0.13 p10 76.99±1.13 r80 305±42(5) GB/round 1.6665 traffic80 508 r70 53±8 median10 83.00±0.13
+scaffold        dir0.6  n=5 final 83.79±0.35 peak 84.13±0.37 p10 79.58±1.32 r80 188±19(5) GB/round 1.6665 traffic80 313 r70 48±4 median10 83.82±0.39
+scaffold        dir1.0  n=3 final 84.19±0.26 peak 84.46±0.27 p10 80.44±0.75 r80 137±15(3) GB/round 1.6665 traffic80 228 r70 40±0 median10 84.23±0.25
+scaffold        iid     n=3 final 83.35±0.17 peak 83.62±0.24 p10 83.03±0.20 r80 127±8(3) GB/round 1.6665 traffic80 211 r70 42±3 median10 83.36±0.20
+fednova         dir0.3  n=3 final 75.58±0.57 peak 76.41±0.58 p10 67.78±1.08 r80 -(0) GB/round 0.8332 traffic80 nan r70 132±35 median10 75.56±0.59
+fednova         dir0.6  n=3 final 76.06±0.45 peak 76.84±0.31 p10 69.73±1.05 r80 -(0) GB/round 0.8332 traffic80 nan r70 82±10 median10 76.03±0.49
+fednova         dir1.0  n=3 final 76.37±0.53 peak 77.22±0.25 p10 71.44±1.25 r80 -(0) GB/round 0.8332 traffic80 nan r70 62±3 median10 76.39±0.57
+fednova         iid     n=3 final 74.67±0.12 peak 77.45±0.05 p10 73.84±0.30 r80 -(0) GB/round 0.8332 traffic80 nan r70 52±3 median10 74.67±0.11
+feddf           dir0.3  n=3 final 69.54±0.54 peak 72.93±0.43 p10 62.01±3.84 r80 -(0) GB/round 0.8332 traffic80 nan r70 142±10 median10 69.89±0.46
+feddf           dir0.6  n=3 final 73.21±0.55 peak 75.40±0.51 p10 67.01±1.27 r80 -(0) GB/round 0.8332 traffic80 nan r70 92±6 median10 73.30±0.55
+feddf           dir1.0  n=3 final 73.35±0.37 peak 75.64±0.39 p10 68.85±1.00 r80 -(0) GB/round 0.8332 traffic80 nan r70 75±9 median10 73.32±0.36
+feddf           iid     n=3 final 73.60±0.50 peak 76.62±0.43 p10 73.03±0.13 r80 -(0) GB/round 0.8332 traffic80 nan r70 58±3 median10 73.62±0.51
+feddiffkd_final dir0.3  n=5 final 83.88±0.31 peak 84.95±0.27 p10 78.68±1.45 r80 135±16(5) GB/round 0.8332 traffic80 112 r70 36±4 median10 83.98±0.28
+feddiffkd_final dir0.6  n=5 final 84.01±0.18 peak 84.77±0.21 p10 79.77±0.69 r80 150±13(5) GB/round 0.8332 traffic80 125 r70 35±4 median10 84.02±0.22
+feddiffkd_final dir1.0  n=3 final 82.57±0.35 peak 83.47±0.43 p10 78.51±0.59 r80 180±22(3) GB/round 0.8332 traffic80 150 r70 33±3 median10 82.55±0.32
+feddiffkd_final iid     n=3 final 76.85±0.43 peak 78.37±0.37 p10 76.09±0.70 r80 -(0) GB/round 0.8332 traffic80 nan r70 55±5 median10 76.89±0.43
+feddiffkd_nofid dir0.3  n=3 final 83.76±0.28 peak 84.93±0.30 p10 78.31±1.17 r80 157±25(3) GB/round 0.8332 traffic80 131 r70 38±3 median10 83.91±0.19
+feddiffkd_nofid dir0.6  n=3 final 83.73±0.52 peak 84.54±0.35 p10 79.28±1.46 r80 147±28(3) GB/round 0.8332 traffic80 122 r70 33±3 median10 83.74±0.47
+feddiffkd_nofid dir1.0  n=3 final 82.31±0.25 peak 83.06±0.11 p10 78.36±0.44 r80 197±3(3) GB/round 0.8332 traffic80 164 r70 38±6 median10 82.32±0.22
+feddiffkd_nofid iid     n=3 final 75.04±0.92 peak 76.61±0.49 p10 74.44±0.83 r80 -(0) GB/round 0.8332 traffic80 nan r70 67±3 median10 75.12±0.84
+feddiffkd       dir0.3  n=3 final 83.55±0.17 peak 84.80±0.11 p10 78.36±1.10 r80 160±26(3) GB/round 0.8332 traffic80 133 r70 35±9 median10 83.62±0.17
+feddiffkd       dir0.6  n=3 final 82.85±0.28 peak 84.36±0.17 p10 78.16±0.63 r80 162±23(3) GB/round 0.8332 traffic80 135 r70 37±3 median10 82.95±0.37
+feddiffkd       dir1.0  n=3 final 80.92±0.35 peak 82.26±0.14 p10 76.87±0.67 r80 207±8(3) GB/round 0.8332 traffic80 172 r70 38±3 median10 80.90±0.39
+feddiffkd       iid     n=3 final 76.75±0.31 peak 77.72±0.22 p10 76.29±0.56 r80 -(0) GB/round 0.8332 traffic80 nan r70 63±3 median10 76.74±0.35
+uniform         dir0.3  n=3 final 71.01±1.06 peak 73.08±0.85 p10 61.61±3.45 r80 -(0) GB/round 0.8332 traffic80 nan r70 203±73 median10 71.22±0.99
+uniform         dir0.6  n=3 final 76.05±0.20 peak 76.67±0.23 p10 69.77±1.42 r80 -(0) GB/round 0.8332 traffic80 nan r70 125±13 median10 76.08±0.21
+real            dir0.3  n=3 final 82.22±2.00 peak 85.09±0.25 p10 80.19±0.79 r80 153±23(3) GB/round 0.8332 traffic80 128 r70 32±3 median10 83.66±1.10
+real            dir0.6  n=3 final 80.77±2.43 peak 84.05±0.50 p10 77.40±4.13 r80 248±40(3) GB/round 0.8332 traffic80 207 r70 38±3 median10 83.12±0.66
+
+== 28 paired tests, Holm
+fedavg          dir0.3  n=3 diff +8.10 p=0.00718 holm=0.0790 CI[5.13,11.08]
+fedavg          dir0.6  n=3 diff +8.03 p=0.00012 holm=0.0035 * CI[7.65,8.41]
+fedavg          dir1.0  n=3 diff +5.80 p=0.00149 holm=0.0268 * CI[4.84,6.77]
+fedavg          iid     n=3 diff +2.05 p=0.00345 holm=0.0482 * CI[1.53,2.57]
+fedprox         dir0.3  n=3 diff +8.84 p=0.00501 holm=0.0652 CI[6.14,11.55]
+fedprox         dir0.6  n=3 diff +7.55 p=0.00097 holm=0.0203 * CI[6.53,8.56]
+fedprox         dir1.0  n=3 diff +6.31 p=0.00050 holm=0.0124 * CI[5.71,6.92]
+fedprox         iid     n=3 diff +2.97 p=0.08740 holm=0.6118 CI[-1.08,7.01]
+scaffold        dir0.3  n=5 diff +0.99 p=0.00213 holm=0.0340 * CI[0.60,1.38]
+scaffold        dir0.6  n=5 diff +0.22 p=0.33112 holm=1.0000 CI[-0.33,0.76]
+scaffold        dir1.0  n=3 diff -1.62 p=0.01766 holm=0.1766 CI[-2.56,-0.68]
+scaffold        iid     n=3 diff -6.50 p=0.00114 holm=0.0229 * CI[-7.44,-5.55]
+fednova         dir0.3  n=3 diff +8.42 p=0.00265 holm=0.0397 * CI[6.55,10.29]
+fednova         dir0.6  n=3 diff +7.97 p=0.00068 holm=0.0156 * CI[7.08,8.86]
+fednova         dir1.0  n=3 diff +6.20 p=0.00090 holm=0.0197 * CI[5.40,7.00]
+fednova         iid     n=3 diff +2.18 p=0.01981 holm=0.1783 CI[0.84,3.52]
+feddf           dir0.3  n=3 diff +14.46 p=0.00117 holm=0.0229 * CI[12.34,16.59]
+feddf           dir0.6  n=3 diff +10.82 p=0.00055 holm=0.0131 * CI[9.73,11.91]
+feddf           dir1.0  n=3 diff +9.23 p=0.00045 holm=0.0118 * CI[8.38,10.07]
+feddf           iid     n=3 diff +3.25 p=0.00151 holm=0.0268 * CI[2.71,3.79]
+feddiffkd_nofid dir0.3  n=3 diff +0.25 p=0.53689 holm=1.0000 CI[-1.19,1.68]
+feddiffkd_nofid dir0.6  n=3 diff +0.29 p=0.44722 holm=1.0000 CI[-1.04,1.63]
+feddiffkd_nofid dir1.0  n=3 diff +0.26 p=0.43010 holm=1.0000 CI[-0.88,1.40]
+feddiffkd_nofid iid     n=3 diff +1.81 p=0.03087 holm=0.2470 CI[0.41,3.22]
+feddiffkd       dir0.3  n=3 diff +0.46 p=0.22754 holm=1.0000 CI[-0.68,1.60]
+feddiffkd       dir0.6  n=3 diff +1.17 p=0.00551 holm=0.0661 CI[0.80,1.55]
+feddiffkd       dir1.0  n=3 diff +1.66 p=0.00041 holm=0.0111 * CI[1.51,1.80]
+feddiffkd       iid     n=3 diff +0.11 p=0.48017 holm=1.0000 CI[-0.43,0.64]
+
+== component tests (family of 4) and further contrasts
+feddiffkd_final uniform dir0.3 3 +12.99 p=0.00395 holm=0.0118 CI 9.47 16.51
+feddiffkd_final uniform dir0.6 3 +7.98 p=0.00056 holm=0.0022 CI 7.17 8.79
+feddiffkd_final real dir0.3 3 +1.79 p=0.26053 holm=0.3162 CI -3.16 6.73
+feddiffkd_final real dir0.6 3 +3.25 p=0.15811 holm=0.3162 CI -3.09 9.6
+uniform fedavg dir0.3 3 -4.89 p=0.0007
+uniform fedavg dir0.6 3 +0.05 p=0.8345
+uniform feddf dir0.3 3 +1.47 p=0.0587
+uniform feddf dir0.6 3 +2.84 p=0.0194
+real fedavg dir0.3 3 +6.32 p=0.0348
+real fedavg dir0.6 3 +4.78 p=0.0863
+median of last 10: FedDiffKD - real dir0.3 +0.50 p=0.4537
+median of last 10: FedDiffKD - real dir0.6 +0.94 p=0.1451
+fresh seeds only dir0.3 {'feddiffkd_final': '83.71±0.04', 'scaffold': '82.87±0.31'}
+fresh seeds only dir0.6 {'feddiffkd_final': '83.99±0.32', 'scaffold': '84.13±0.16'}
+
+== Friedman
+4 settings x 8 methods (metric: final_acc)
+Friedman chi2 = 25.333, p = 6.62e-04
+Nemenyi critical difference (alpha=0.05) = 5.250
+{'feddiffkd_final': 1.5, 'scaffold': 2.0, 'feddiffkd_nofid': 3.0, 'feddiffkd': 3.5, 'fedavg': 5.5, 'fednova': 6.0, 'fedprox': 6.5, 'feddf': 8.0}
+6 settings x 6 methods (metric: final_acc)
+Friedman chi2 = 22.286, p = 4.62e-04
+Nemenyi critical difference (alpha=0.05) = 3.078
+{'scaffold': 1.33, 'feddiffkd_final': 2.33, 'fednova': 3.5, 'fedavg': 3.5, 'fedprox': 4.33, 'feddf': 6.0}
+
+== sudden drops after round 300: evaluations > 5 points below the median of the 11 around them
+fedavg dir0.3 3/350 = 0.9% worst 6.9
+fedavg dir0.6 0/350 = 0.0% worst 1.6
+scaffold dir0.3 0/700 = 0.0% worst 2.8
+scaffold dir0.6 0/700 = 0.0% worst 1.2
+feddf dir0.3 0/420 = 0.0% worst 4.8
+feddf dir0.6 0/420 = 0.0% worst 2.6
+feddiffkd_final dir0.3 5/700 = 0.7% worst 14.4
+feddiffkd_final dir0.6 2/700 = 0.3% worst 5.4
+uniform dir0.3 5/420 = 1.2% worst 8.5
+uniform dir0.6 0/420 = 0.0% worst 2.7
+real dir0.3 12/420 = 2.9% worst 30.4
+real dir0.6 8/420 = 1.9% worst 51.4
+
+== partial Spearman FID-gain | FedAvg accuracy
+feddiffkd_nofid dir0.3 rho 0.65  rho(FID,FedAvg) -0.90  rho(gain,FedAvg) -0.85  partial -0.55 p=0.123
+feddiffkd_nofid dir0.6 rho 0.77  rho(FID,FedAvg) -0.89  rho(gain,FedAvg) -0.94  partial -0.43 p=0.246
+feddiffkd_nofid dir1.0 rho 0.82  rho(FID,FedAvg) -0.90  rho(gain,FedAvg) -0.94  partial -0.20 p=0.598
+feddiffkd_nofid iid rho 0.68  rho(FID,FedAvg) -0.89  rho(gain,FedAvg) -0.77  partial -0.00 p=0.994
+feddiffkd_final dir0.3 rho 0.73  rho(FID,FedAvg) -0.87  rho(gain,FedAvg) -0.93  partial -0.38 p=0.318
+feddiffkd_final dir0.6 rho 0.76  rho(FID,FedAvg) -0.82  rho(gain,FedAvg) -0.98  partial -0.32 p=0.395
+feddiffkd_final dir1.0 rho 0.64  rho(FID,FedAvg) -0.87  rho(gain,FedAvg) -0.83  partial -0.30 p=0.434
+feddiffkd_final iid rho 0.75  rho(FID,FedAvg) -0.82  rho(gain,FedAvg) -0.94  partial -0.12 p=0.764
+
+== temperature scaling, two-fold on the test set (fit T on one half, evaluate on the other)
+fedavg acc 76.10±0.74 ece 11.75±0.39 nll 0.861±0.006 T 1.52±0.04 ece_ts 3.11±0.49 nll_ts 0.759±0.018
+fedprox acc 75.31±0.82 ece 11.87±0.74 nll 0.885±0.009 T 1.52±0.07 ece_ts 2.73±0.28 nll_ts 0.782±0.021
+scaffold acc 83.25±0.19 ece 6.03±0.21 nll 0.545±0.004 T 1.27±0.02 ece_ts 1.92±0.20 nll_ts 0.520±0.003
+fednova acc 75.87±0.54 ece 12.55±0.47 nll 0.896±0.017 T 1.58±0.05 ece_ts 3.01±0.09 nll_ts 0.771±0.014
+feddf acc 70.14±0.99 ece 8.14±0.97 nll 0.948±0.015 T 1.32±0.07 ece_ts 1.61±0.39 nll_ts 0.906±0.020
+feddiffkd_final acc 84.32±0.23 ece 6.64±0.14 nll 0.566±0.006 T 1.22±0.01 ece_ts 3.20±0.21 nll_ts 0.543±0.008
+uniform acc 70.91±1.33 ece 8.06±0.28 nll 0.925±0.032 T 1.30±0.00 ece_ts 1.74±0.37 nll_ts 0.885±0.031
+centralised 88.58±0.20

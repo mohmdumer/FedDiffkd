@@ -58,12 +58,12 @@ def rounds_to_target(h, target):
 
 
 def mean_curve(hist, dataset, partition, method, metric):
-    """Stack all seeds of one config on a common round grid -> rounds, mean, std, n."""
+    """Average all seeds of one config over the rounds they were all evaluated at -> rounds, mean, std, n.
+    (FedAvg seed 42 on CIFAR-10 was evaluated every 10 rounds, all other runs every 5.)"""
     hs = [h for (d, p, m, _), h in hist.items() if (d, p, m) == (dataset, partition, method)]
     hs = [h for h in hs if metric in h.columns]  # runs started before a metric existed lack its column
     if not hs:
         return None
-    n = min(len(h) for h in hs)
-    rounds = hs[0]['round'].values[:n]
-    vals = np.stack([h[metric].values[:n].astype(float) for h in hs])
+    x = pd.concat([h.set_index('round')[metric].astype(float) for h in hs], axis=1, join='inner').sort_index()
+    rounds, vals = x.index.values, x.values.T
     return rounds, np.nanmean(vals, 0), np.nanstd(vals, 0), len(hs)

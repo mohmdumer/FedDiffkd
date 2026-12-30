@@ -12,6 +12,12 @@ _smoke/
 *.pth
 *.npz
 *.npy
+!results/**/*.npy
+!results_revision/**/*.npy
 analysis_out/figures/
-results/**/final_model.pt
-results_ablation/**/final_model.pt
+analysis_out/revision_stats_partial.txt
+
+# state of queue_revision.py
+results_revision/queue.log
+results_revision/status.json
+results_revision/STOP
